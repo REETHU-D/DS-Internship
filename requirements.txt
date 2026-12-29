@@ -1,4 +1,2 @@
-numpy
-pandas
-scipy
-scikit-learn
+requests
+beautifulsoup4
